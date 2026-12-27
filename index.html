@@ -102,7 +102,7 @@ nav{gap:0 20px;padding-block:14px 0}
 .pond canvas#mark{inset:0 auto auto 0;width:auto;height:auto;will-change:transform;mix-blend-mode:screen}
 .hero{background:none;pointer-events:none;max-height:none;overflow:visible}.hero::after{display:none}.hero a{pointer-events:auto}
 .sheet{position:relative;width:min(1100px,100% - 24px);margin:0 auto 28px;background:var(--bg);border-radius:26px;padding:0 clamp(20px,4.6vw,60px);box-shadow:0 0 0 1px #9fd8e01f,0 -10px 70px #000f17b0}
-.sheet main{padding-inline:0}.sheet footer{padding-inline:0}
+.sheet main{padding-inline:0;padding-bottom:64px}
 
 .me{width:clamp(150px,24vh,224px);aspect-ratio:1;border-radius:50%;overflow:hidden;margin:7px 0 30px 7px;box-shadow:0 0 0 5px #06212c,0 0 0 7px #ff7f54,0 20px 60px #000c14c7}
 .me img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.22);transform-origin:52% 30%}
@@ -181,9 +181,8 @@ b.onclick=()=>{const l=!r.classList.contains('light');set(l);try{localStorage.se
 </header>
 <div class="sheet">
 <main>
-<section id="about"><h2>About me</h2><div class="about"><div><p>I am a PhD student in the <a href="https://graphics.cs.uni-tuebingen.de/">Computer Graphics and Vision group</a> at the University of Tübingen, advised by <a href="https://graphics.cs.uni-tuebingen.de/team/head">Prof. Hendrik Lensch</a>, and a scholar of the <a href="https://imprs.is.mpg.de/">International Max Planck Research School for Intelligent Systems (IMPRS-IS)</a>.</p>
-<p>My research explores how semantic understanding of objects, their interactions, and scene dynamics can complement visual correspondence to maintain identity through occlusions and appearance changes. More broadly, I am interested in the interplay between tracking and multimodal reasoning, particularly how vision-language models can develop a persistent understanding of dynamic scenes and reason about events and state changes that are not directly observable. My previous research spans self-supervised learning, histopathological image analysis, and surgical video analysis.</p>
-<p>Before Tübingen, I completed a dual degree at the Indian Institute of Technology Bombay: a B.Tech in Energy Engineering with an M.Tech in Artificial Intelligence and Data Science, and a minor in Computer Science. There I worked with <a href="https://biplab-banerjee.github.io/">Prof. Biplab Banerjee</a> on few-shot hyperspectral image classification and domain generalization, and with <a href="https://aditya-grover.github.io/">Prof. Aditya Grover</a> (UCLA) on vision-and-language navigation.</p>
+<section id="about"><h2>About me</h2><div class="about"><div><p>I am a PhD student in the <a href="https://graphics.cs.uni-tuebingen.de/">Computer Graphics and Vision group</a> at the University of Tübingen, advised by <a href="https://graphics.cs.uni-tuebingen.de/team/head">Prof. Hendrik Lensch</a>, and a scholar of the <a href="https://imprs.is.mpg.de/">International Max Planck Research School for Intelligent Systems (IMPRS-IS)</a>. Previously, I completed a dual degree at the Indian Institute of Technology Bombay: a B.Tech in Energy Engineering and an M.Tech in Artificial Intelligence and Data Science, along with a minor in Computer Science. There I worked with <a href="https://biplab-banerjee.github.io/">Prof. Biplab Banerjee</a> on few-shot hyperspectral image classification and domain generalization, and collaborated with <a href="https://aditya-grover.github.io/">Prof. Aditya Grover</a> (UCLA) on vision-and-language navigation.</p>
+<p>My current research explores how semantic understanding of objects, their interactions, and scene dynamics can complement visual correspondence to maintain identity through occlusions and appearance changes. More broadly, I am interested in the interplay between tracking and multimodal reasoning, particularly how vision-language models can develop a persistent understanding of dynamic scenes and reason about events and state changes that are not directly observable. I have also worked on self-supervised learning, histopathological image analysis, and surgical video analysis.</p>
 <p class="seek">🔎 I am looking for <b>research internships</b>, <b>research visits</b> and <b>full-time research scientist roles</b>. Feel free to <a href="mailto:valay.bundele@uni-tuebingen.de">reach out</a>!</p><ul class="interests"><li>Video Understanding</li><li>Vision-Language Models</li><li>Self-Supervised Learning</li><li>Surgical Video Analysis</li><li>Digital Pathology</li></ul></div></div></section>
 <section id="news">
   <h2>News</h2>
@@ -267,7 +266,6 @@ b.onclick=()=>{const l=!r.classList.contains('light');set(l);try{localStorage.se
   </ul>
 </section>
 </main>
-<footer><span>Tübingen, Germany</span></footer>
 </div>
 <script>
 // Water surface: a small ripple simulation that bends and lights the drawn scene. Returns null without WebGL2.
